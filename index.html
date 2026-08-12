@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Veritas AI — Engineering Intelligence. Building Trust.</title>
+<meta name="description" content="Veritas AI is an applied artificial intelligence company building trusted intelligence infrastructure for finance, enterprise and software development." />
+<meta property="og:title" content="Veritas AI" />
+<meta property="og:description" content="Engineering Intelligence. Building Trust." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='40%25' r='60%25'%3E%3Cstop offset='0%25' stop-color='%237de9ff'/%3E%3Cstop offset='100%25' stop-color='%231a7fd4'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23040610'/%3E%3Cpath d='M16 18 L32 48 L48 18' fill='none' stroke='url(%23g)' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='48' r='4' fill='%237de9ff'/%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/style.css" />
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- ======== WEBGL UNIVERSE ======== -->
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ======== CURSOR ======== -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-halo" aria-hidden="true"></div>
+
+<!-- ======== NAV ======== -->
+<nav class="nav" id="nav">
+  <a class="nav__brand" href="#top" data-hover>
+    <span class="nav__mark">V</span>
+    <span class="nav__name">VERITAS&nbsp;AI</span>
+  </a>
+  <div class="nav__links">
+    <a href="#awakening" data-hover>Story</a>
+    <a href="#software" data-hover>Ecosystem</a>
+    <a href="#global" data-hover>Vision</a>
+  </div>
+</nav>
+
+<!-- ======== SCENE PROGRESS ======== -->
+<div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+
+<main id="top">
+
+  <!-- SCENE 1 — THE UNKNOWN -->
+  <section class="scene scene--void" id="void" data-scene="void">
+    <div class="beat beat--tall">
+      <p class="whisper reveal">Every important decision begins with uncertainty.</p>
+      <div class="scroll-hint reveal" data-delay="1">
+        <span class="scroll-hint__line"></span>
+        <span class="scroll-hint__label">begin</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 2 — INFORMATION WITHOUT INTELLIGENCE -->
+  <section class="scene scene--fragments" id="fragments" data-scene="fragments">
+    <div class="beat">
+      <h2 class="colossal reveal">The world is drowning<br/>in information.</h2>
+    </div>
+
+    <div class="beat beat--frags">
+      <div class="frag-field" aria-hidden="true">
+        <span class="frag" style="--fx:12%; --fy:18%; --fd:0s">Contracts</span>
+        <span class="frag" style="--fx:74%; --fy:12%; --fd:.7s">Source code</span>
+        <span class="frag" style="--fx:22%; --fy:66%; --fd:1.3s">Financial reports</span>
+        <span class="frag" style="--fx:80%; --fy:58%; --fd:.3s">Knowledge bases</span>
+        <span class="frag" style="--fx:8%;  --fy:42%; --fd:1.8s">Emails</span>
+        <span class="frag" style="--fx:60%; --fy:80%; --fd:.9s">Payments</span>
+        <span class="frag" style="--fx:42%; --fy:8%;  --fd:1.5s">Requirements</span>
+        <span class="frag" style="--fx:64%; --fy:34%; --fd:2.1s">Project updates</span>
+      </div>
+      <h2 class="colossal reveal">Millions of<br/>disconnected fragments.</h2>
+      <p class="sub reveal" data-delay="1">More data than ever before. Less certainty than ever before.</p>
+    </div>
+
+    <div class="beat">
+      <h2 class="colossal reveal">They don't need<br/>more information.</h2>
+    </div>
+  </section>
+
+  <!-- SCENE 3 — THE AWAKENING -->
+  <section class="scene scene--awakening" id="awakening" data-scene="awakening">
+    <div class="beat beat--tall">
+      <h2 class="colossal colossal--glow reveal">They need intelligence.</h2>
+      <p class="sub reveal" data-delay="1">Veritas AI exists to connect fragmented information into trusted intelligence.</p>
+    </div>
+  </section>
+
+  <!-- SCENE 4 — VERITAS AI -->
+  <section class="scene scene--veritas" id="veritas" data-scene="veritas">
+    <div class="beat">
+      <p class="eyebrow reveal">Veritas AI</p>
+      <h2 class="colossal reveal">We build<br/>trusted intelligence.</h2>
+      <p class="sub sub--wide reveal" data-delay="1">
+        Veritas AI is an applied artificial intelligence company building AI-powered trust
+        infrastructure and domain-specific intelligence systems for enterprises, financial markets
+        and software development — specialized platforms that analyze, verify, explain and
+        support critical decision-making.
+      </p>
+    </div>
+    <div class="beat">
+      <div class="twin">
+        <div class="glass glass--sliver reveal" data-hover>
+          <p class="glass__label">Mission</p>
+          <p class="glass__text">To engineer trustworthy artificial intelligence that transforms complex information into transparent, explainable and actionable intelligence for businesses, institutions and professionals.</p>
+        </div>
+        <div class="glass glass--sliver reveal" data-delay="1" data-hover>
+          <p class="glass__label">Vision</p>
+          <p class="glass__text">To build the world's leading ecosystem of specialized AI platforms that power trust, intelligence and decision-making across software development, financial markets and enterprise operations.</p>
+        </div>
+        <div class="glass glass--sliver glass--full reveal" data-delay="2" data-hover>
+          <p class="glass__label">Core focus areas</p>
+          <ul class="chips">
+            <li>AI Trust Infrastructure</li>
+            <li>Project Assurance</li>
+            <li>Financial Intelligence</li>
+            <li>Enterprise Intelligence</li>
+            <li>Small Language Models</li>
+            <li>Decision Intelligence</li>
+            <li>Risk Intelligence</li>
+            <li>Knowledge Intelligence</li>
+            <li>AI Automation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 5 — SOFTWARE INTELLIGENCE -->
+  <section class="scene scene--software" id="software" data-scene="software">
+    <div class="beat beat--intro">
+      <p class="eyebrow eyebrow--green reveal">01 · AI Trust Infrastructure</p>
+      <h2 class="colossal reveal">Trust,<br/>made measurable.</h2>
+      <p class="sub sub--wide reveal" data-delay="1">
+        A neutral intelligence layer between clients, software development companies and financing
+        partners — every stakeholder working from the same trusted source of information.
+      </p>
+    </div>
+
+    <div class="beat beat--panel">
+      <article class="glass node node--green reveal" data-hover>
+        <header class="node__head">
+          <div>
+            <p class="node__kicker">Flagship enterprise solution</p>
+            <h3 class="node__name">AI Trust &amp; Project Assurance Platform</h3>
+          </div>
+          <span class="badge badge--dev"><i></i>Under development</span>
+        </header>
+        <p class="node__desc">
+          An AI-powered project assurance and financial protection platform that acts as a
+          trusted intermediary between software development companies and their clients.
+          It doesn't simply manage projects — it continuously analyzes project activity,
+          verifies deliverables and monitors execution, replacing subjective updates with
+          objective project intelligence and measurable confidence in software delivery.
+        </p>
+        <p class="node__label">The platform ensures</p>
+        <div class="queries">
+          <p class="query" data-hover>Projects are transparent</p>
+          <p class="query" data-hover>Deliverables are verified</p>
+          <p class="query" data-hover>Contracts are understandable</p>
+          <p class="query" data-hover>Payments are protected</p>
+          <p class="query" data-hover>Both parties remain accountable</p>
+        </div>
+        <p class="node__label">Capabilities</p>
+        <ul class="caps caps--flow">
+          <li>AI-powered Project Assurance</li>
+          <li>Project Intelligence</li>
+          <li>Requirement Analysis</li>
+          <li>Scope Verification</li>
+          <li>Milestone Validation</li>
+          <li>Progress Verification</li>
+          <li>Documentation Intelligence</li>
+          <li>Contract Intelligence</li>
+          <li>Change Request Analysis</li>
+          <li>Delivery Confidence Score</li>
+          <li>Project Health Score</li>
+          <li>Delay Prediction</li>
+          <li>Risk Assessment</li>
+          <li>Timeline Forecasting</li>
+          <li>Development Analytics</li>
+          <li>AI-powered Reporting</li>
+          <li>Stakeholder Transparency</li>
+          <li>Decision Intelligence</li>
+        </ul>
+        <p class="node__foot">Evolving into a complete AI Trust Infrastructure — integrating project assurance, financial risk assessment, project financing and intelligent governance for enterprise software development.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SCENE 6 — ENTERPRISE INTELLIGENCE -->
+  <section class="scene scene--enterprise" id="enterprise" data-scene="enterprise">
+    <div class="beat beat--intro">
+      <p class="eyebrow eyebrow--violet reveal">02 · Enterprise Intelligence</p>
+      <h2 class="colossal reveal">Your company,<br/>understood by AI.</h2>
+      <p class="sub sub--wide reveal" data-delay="1">
+        Private AI systems that learn only your organization's knowledge — and never leave it.
+      </p>
+    </div>
+
+    <div class="beat beat--panel">
+      <article class="glass node node--violet reveal" data-hover>
+        <header class="node__head">
+          <div>
+            <p class="node__kicker">Private small language models</p>
+            <h3 class="node__name">Neuro Pilot</h3>
+          </div>
+          <span class="badge badge--dev"><i></i>Under development</span>
+        </header>
+        <p class="node__desc">
+          Build secure, industry-specific Small Language Models trained exclusively on your
+          organization's own knowledge. Every deployment is private, isolated and fully controlled
+          by the organization — complete ownership, privacy and security. The AI understands only
+          the information it has been authorized to learn.
+        </p>
+        <div class="steps">
+          <div class="step" data-hover><span>01</span>Drag &amp; drop enterprise data</div>
+          <div class="step" data-hover><span>02</span>Knowledge is processed &amp; organized</div>
+          <div class="step" data-hover><span>03</span>A private SLM is trained</div>
+          <div class="step" data-hover><span>04</span>A secure AI assistant deploys</div>
+          <div class="step" data-hover><span>05</span>Knowledge updates continuously</div>
+        </div>
+        <div class="node__grid">
+          <div class="subnode">
+            <p class="node__label">Knowledge sources</p>
+            <ul class="caps">
+              <li>PDF, Word, Excel, PowerPoint</li>
+              <li>Policies &amp; SOPs</li>
+              <li>Contracts</li>
+              <li>Research papers</li>
+              <li>Technical documentation</li>
+              <li>Internal knowledge bases</li>
+              <li>Enterprise databases</li>
+            </ul>
+          </div>
+          <div class="subnode">
+            <p class="node__label">Enterprise capabilities</p>
+            <ul class="caps">
+              <li>Industry-specific intelligence</li>
+              <li>Company-specific knowledge</li>
+              <li>Local deployment &amp; offline operation</li>
+              <li>Complete data privacy</li>
+              <li>Enterprise-grade security</li>
+              <li>Secure knowledge retrieval</li>
+              <li>Context-aware reasoning</li>
+              <li>Intelligent document search</li>
+            </ul>
+          </div>
+        </div>
+        <p class="node__foot">Scattered enterprise knowledge becomes a secure, intelligent assistant — without exposing sensitive information to external AI services.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SCENE 7 — FINANCIAL INTELLIGENCE -->
+  <section class="scene scene--financial" id="financial" data-scene="financial">
+    <div class="beat beat--intro">
+      <p class="eyebrow eyebrow--gold reveal">03 · Financial Intelligence</p>
+      <h2 class="colossal reveal">Markets, understood.</h2>
+      <p class="sub sub--wide reveal" data-delay="1">
+        Platforms that analyze markets, understand fundamentals and evaluate conditions —
+        transforming raw data into intelligence backed by evidence and confidence scoring.
+      </p>
+    </div>
+
+    <!-- SpikeBulls -->
+    <div class="beat beat--panel">
+      <article class="glass node node--gold reveal" data-hover>
+        <header class="node__head">
+          <div>
+            <p class="node__kicker">D2C trading software · MT5 · XAUUSD (Gold)</p>
+            <h3 class="node__name">
+              <a class="node-link" href="https://spikebulls.site" target="_blank" rel="noopener" data-hover>
+                <span class="node-link__text">SpikeBulls</span>
+                <span class="node-link__pill"><em>spikebulls.site</em><i>↗</i></span>
+              </a>
+            </h3>
+          </div>
+          <span class="badge badge--live"><i></i>Live</span>
+        </header>
+        <p class="node__desc">
+          A Direct-to-Consumer trading software company building proprietary MetaTrader&nbsp;5
+          technology for the Forex market, specializing in XAUUSD (Gold). Instead of overwhelming
+          traders with dozens of indicators, SpikeBulls delivers a complete position-trading
+          workflow — Spike Nova identifies high-probability opportunities, Spike Algo executes
+          them with rule-based discipline — replacing emotional decisions with systematic,
+          technology-driven trading.
+        </p>
+        <div class="node__grid">
+          <div class="subnode">
+            <h4 class="subnode__name">Spike Nova</h4>
+            <p class="subnode__tag">Advanced MT5 trading indicator</p>
+            <ul class="caps">
+              <li>Clear Buy &amp; Sell signals</li>
+              <li>Proprietary trading logic</li>
+              <li>Global trading sessions on-chart</li>
+              <li>Future Pattern price projections</li>
+              <li>Market structure &amp; trend analysis</li>
+              <li>Optimized for XAUUSD (Gold)</li>
+              <li>Built for position trading</li>
+              <li>Clean, professional charting</li>
+            </ul>
+          </div>
+          <div class="subnode">
+            <h4 class="subnode__name">Spike Algo</h4>
+            <p class="subnode__tag">Automated MT5 Expert Advisor</p>
+            <ul class="caps">
+              <li>Automated trade execution</li>
+              <li>Buy &amp; Sell order automation</li>
+              <li>Position management</li>
+              <li>Automatic order monitoring</li>
+              <li>Strategy-based, rule-driven execution</li>
+              <li>Risk management controls</li>
+              <li>Consistent, emotion-free trading</li>
+              <li>Seamless MT5 integration</li>
+            </ul>
+          </div>
+        </div>
+        <p class="node__foot">Analyze with Nova, execute with Algo — quality over quantity, discipline over impulse. SpikeBulls builds software tools only; all trading decisions remain with the trader.</p>
+      </article>
+    </div>
+
+    <!-- Borsel Handler -->
+    <div class="beat beat--panel">
+      <article class="glass node node--gold reveal" data-hover>
+        <header class="node__head">
+          <div>
+            <p class="node__kicker">Institutional intelligence · Indian markets</p>
+            <h3 class="node__name">Borsel Handler</h3>
+          </div>
+          <span class="badge badge--dev"><i></i>Under development</span>
+        </header>
+        <p class="node__desc">
+          An investment analyst, not a data provider. Instead of presenting thousands of charts,
+          tables and metrics, Borsel Handler puts a team of specialist AI agents to work — each
+          mastering a single domain, from macroeconomics and company fundamentals to technicals,
+          news and market sentiment. Their findings merge into a machine-learning prediction, and
+          every recommendation arrives with confidence scoring, supporting evidence, potential
+          risks, targets and the clear reasoning behind the call.
+        </p>
+        <div class="steps">
+          <div class="step" data-hover><span>01</span>Market data flows in — prices, filings, macro, news</div>
+          <div class="step" data-hover><span>02</span>Specialist agents analyze their own domains</div>
+          <div class="step" data-hover><span>03</span>Findings become a unified ML prediction</div>
+          <div class="step" data-hover><span>04</span>Every call is explained — confidence, evidence, risks</div>
+        </div>
+        <div class="queries">
+          <p class="query" data-hover>"Which stock should I buy today?"</p>
+          <p class="query" data-hover>"Which stock should I avoid — and why?"</p>
+          <p class="query" data-hover>"How confident is this recommendation?"</p>
+          <p class="query" data-hover>"What risks should I monitor?"</p>
+          <p class="query" data-hover>"What could invalidate this prediction?"</p>
+        </div>
+        <div class="node__grid">
+          <div class="subnode">
+            <p class="node__label">Specialist AI agents</p>
+            <ul class="caps">
+              <li>Macro Agent</li>
+              <li>Fundamental Agent</li>
+              <li>Technical Agent</li>
+              <li>News Agent</li>
+              <li>Sentiment Agent</li>
+              <li>Risk Agent</li>
+              <li>Portfolio Agent</li>
+            </ul>
+          </div>
+          <div class="subnode">
+            <p class="node__label">Intelligence coverage</p>
+            <ul class="caps">
+              <li>Live market &amp; price data</li>
+              <li>Company fundamentals &amp; filings</li>
+              <li>Macroeconomic &amp; sector indicators</li>
+              <li>News &amp; regulatory announcements</li>
+              <li>Social &amp; market sentiment</li>
+              <li>FII &amp; DII institutional flows</li>
+              <li>Technical indicators &amp; patterns</li>
+              <li>Explainable AI reasoning</li>
+            </ul>
+          </div>
+        </div>
+        <p class="node__foot">Institutional-quality research, made conversational — every prediction transparent, every risk on the table.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SCENE 8 — INTELLIGENCE INFRASTRUCTURE -->
+  <section class="scene scene--infra" id="infrastructure" data-scene="infra">
+    <div class="beat beat--tall">
+      <h2 class="colossal reveal">Veritas isn't building products.</h2>
+      <h2 class="colossal colossal--glow reveal" data-delay="1">It's building intelligence infrastructure.</h2>
+      <div class="orbits reveal" data-delay="2" aria-hidden="true">
+        <span class="orbit orbit--gold">Finance</span>
+        <span class="orbit orbit--violet">Enterprise</span>
+        <span class="orbit orbit--green">Software</span>
+      </div>
+      <p class="sub reveal" data-delay="3">
+        The future of AI is not about replacing people — it is about helping organizations
+        make better decisions with confidence.
+      </p>
+    </div>
+  </section>
+
+  <!-- SCENE 9 — GLOBAL SCALE -->
+  <section class="scene scene--global" id="global" data-scene="global">
+    <div class="beat beat--tall">
+      <p class="eyebrow reveal">Brand positioning</p>
+      <h2 class="colossal reveal">A trusted intelligence layer<br/>for the world's decisions.</h2>
+      <p class="sub sub--wide reveal" data-delay="1">
+        Our ecosystem spans AI trust infrastructure, financial intelligence, investment intelligence
+        and enterprise AI — helping organizations replace uncertainty with transparency, confidence
+        and trusted intelligence.
+      </p>
+      <div class="orbits reveal" data-delay="2" aria-label="Core values">
+        <span class="orbit orbit--cyan">Truth</span>
+        <span class="orbit orbit--cyan">Trust</span>
+        <span class="orbit orbit--cyan">Intelligence</span>
+        <span class="orbit orbit--cyan">Transparency</span>
+        <span class="orbit orbit--cyan">Security</span>
+        <span class="orbit orbit--cyan">Innovation</span>
+        <span class="orbit orbit--cyan">Precision</span>
+        <span class="orbit orbit--cyan">Reliability</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL SCENE -->
+  <section class="scene scene--final" id="final" data-scene="final">
+    <div class="beat beat--tall">
+      <p class="whisper reveal">AI should help people make better decisions —<br/>not just generate more information.</p>
+    </div>
+    <div class="beat beat--tall">
+      <h1 class="wordmark reveal">VERITAS&nbsp;AI</h1>
+      <p class="tagline reveal" data-delay="1">Engineering Intelligence. Building Trust.</p>
+    </div>
+    <footer class="footer">
+      <span>© 2026 Veritas AI</span>
+      <span>Applied Artificial Intelligence</span>
+    </footer>
+  </section>
+
+</main>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
